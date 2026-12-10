@@ -1,6 +1,12 @@
 node_modules/
-.env
 dist/
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite3
+*.db
+uploads/
+server/uploads/
 .DS_Store
-server/uploads/*
-!server/uploads/.gitkeep
+*.log
